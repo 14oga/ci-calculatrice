@@ -19,3 +19,4 @@ java -jar target/ci-calculatrice-1.0.0-SNAPSHOT.jar
 - Root POM : `pom.xml`
 - Goals and options : `clean package`
 - Artefacts a archiver : `target/*.jar`
+- Declenchement automatique : scrutation du depot toutes les 2 minutes (`H/2 * * * *`)
